@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品 · 猫小贤</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">猫小贤</a>
+      <button class="menu-toggle" aria-label="菜单">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="works.html" class="active">作品</a></li>
+        <li><a href="materials.html">资料</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top: 140px;">
+    <div class="container">
+      <h2 class="section-title">作品</h2>
+      <p class="section-subtitle">摄影、写作、书法与设计，都是记录与表达的方式</p>
+
+      <!-- 分类筛选（简单版） -->
+      <div class="about-tags" style="margin-bottom: 40px;" id="filter-tags">
+        <span class="tag" data-filter="all" style="cursor:pointer; background: var(--primary); color:#fff;">全部</span>
+        <span class="tag" data-filter="photo" style="cursor:pointer;">摄影</span>
+        <span class="tag" data-filter="writing" style="cursor:pointer;">写作</span>
+        <span class="tag" data-filter="calligraphy" style="cursor:pointer;">书法</span>
+        <span class="tag" data-filter="design" style="cursor:pointer;">设计</span>
+      </div>
+
+      <div class="works-grid" id="works-container">
+        <!-- 摄影 -->
+        <article class="work-card" data-category="photo">
+          <div class="work-image">摄影作品 01</div>
+          <div class="work-body">
+            <p class="work-category">摄影</p>
+            <h3 class="work-title">光影日记 · 其一</h3>
+            <p class="work-desc">清晨的窗边，光慢慢爬过桌面。记录那些安静却明亮的时刻。</p>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="photo">
+          <div class="work-image">摄影作品 02</div>
+          <div class="work-body">
+            <p class="work-category">摄影</p>
+            <h3 class="work-title">城市边缘</h3>
+            <p class="work-desc">高楼与荒草之间的交界，寻找现代生活中被忽略的自然痕迹。</p>
+          </div>
+        </article>
+
+        <!-- 写作 -->
+        <article class="work-card" data-category="writing">
+          <div class="work-image">文字作品 01</div>
+          <div class="work-body">
+            <p class="work-category">写作</p>
+            <h3 class="work-title">碎语集</h3>
+            <p class="work-desc">关于时间、记忆与日常的短章。写给愿意停下来读几行的人。</p>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="writing">
+          <div class="work-image">文字作品 02</div>
+          <div class="work-body">
+            <p class="work-category">写作</p>
+            <h3 class="work-title">雨天书签</h3>
+            <p class="work-desc">一场持续的雨，几本旧书，和一些被打湿的思绪。</p>
+          </div>
+        </article>
+
+        <!-- 书法 -->
+        <article class="work-card" data-category="calligraphy">
+          <div class="work-image">书法作品 01</div>
+          <div class="work-body">
+            <p class="work-category">书法</p>
+            <h3 class="work-title">临帖手记</h3>
+            <p class="work-desc">从临摹到尝试创作，笔墨是让自己慢下来的方式。</p>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="calligraphy">
+          <div class="work-image">书法作品 02</div>
+          <div class="work-body">
+            <p class="work-category">书法</p>
+            <h3 class="work-title">日常字课</h3>
+            <p class="work-desc">每日一帖，记录练习中的得失与小小的进步。</p>
+          </div>
+        </article>
+
+        <!-- 设计 -->
+        <article class="work-card" data-category="design">
+          <div class="work-image">设计作品 01</div>
+          <div class="work-body">
+            <p class="work-category">设计</p>
+            <h3 class="work-title">个人品牌视觉</h3>
+            <p class="work-desc">为这个小小的站点做的视觉尝试，希望简洁而有温度。</p>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="design">
+          <div class="work-image">设计作品 02</div>
+          <div class="work-body">
+            <p class="work-category">设计</p>
+            <h3 class="work-title">海报与排版练习</h3>
+            <p class="work-desc">一些关于文字排版与视觉层次的小练习。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 猫小贤 · 用文字与影像记录生活</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
