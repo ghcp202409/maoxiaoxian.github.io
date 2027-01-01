@@ -6,20 +6,21 @@
   <title>作品 · 貓小賢</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <nav class="navbar">
     <div class="nav-container">
-      <a href="index.html" class="logo">貓小賢</a>
+      <a href="index.html" class="logo">貓小賢<span class="logo-seal" aria-hidden="true">賢</span></a>
       <button class="menu-toggle" aria-label="菜單">☰</button>
       <ul class="nav-links">
         <li><a href="index.html">首頁</a></li>
         <li><a href="works.html" class="active">作品</a></li>
-        <li><a href="materials.html">資料</a></li>
-        <li><a href="contact.html">聯繫</a></li>
+        <li><a href="animation.html">動畫</a></li>
+        <li><a href="shili.html">詩曆</a></li>
+        <li><a href="index.html#about">關於我</a></li>
       </ul>
     </div>
   </nav>
@@ -43,7 +44,7 @@
         <article class="work-card" data-category="photo">
           <div class="work-image"><img src="6.jpg" alt="攝影作品 01 - 光影日記" style="width:100%; height:100%; object-fit:cover;"></div>
           <div class="work-body">
-            <p class="work-category">攝影</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">攝</span><p class="work-category">攝影</p></div>
             <h3 class="work-title">光影日記 · 其一</h3>
             <p class="work-desc">一年好景君須記，最是橙黃橘綠時。</p>
           </div>
@@ -52,7 +53,7 @@
         <article class="work-card" data-category="photo">
           <div class="work-image"><img src="7.jpg" alt="攝影作品 02 - 城市邊緣" style="width:100%; height:100%; object-fit:cover;"></div>
           <div class="work-body">
-            <p class="work-category">攝影</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">攝</span><p class="work-category">攝影</p></div>
             <h3 class="work-title">城市邊緣</h3>
             <p class="work-desc">高樓與荒草之間的交界，尋找現代生活中被忽略的自然痕跡。</p>
           </div>
@@ -64,7 +65,7 @@
             <img src="5.jpg" alt="文字作品 01 - 碎語集" style="width:100%; height:100%; object-fit:cover;">
           </div>
           <div class="work-body">
-            <p class="work-category">寫作</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">文</span><p class="work-category">寫作</p></div>
             <h3 class="work-title">碎語集</h3>
             <p class="work-desc">關於時間、記憶與日常的短章。寫給願意停下來讀幾行的人。</p>
           </div>
@@ -73,7 +74,7 @@
         <article class="work-card" data-category="writing">
           <div class="work-image"><img src="8.jpg" alt="文字作品 02 - 雨天書籤" style="width:100%; height:100%; object-fit:cover;"></div>
           <div class="work-body">
-            <p class="work-category">寫作</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">文</span><p class="work-category">寫作</p></div>
             <h3 class="work-title">雨天書籤</h3>
             <p class="work-desc">一場持續的雨，幾本舊書，和一些被打溼的思緒。</p>
           </div>
@@ -85,7 +86,7 @@
             <video controls playsinline preload="metadata" poster="chunye-cover.jpg" style="width:100%; height:100%; object-fit:cover;" src="chunye-site.mp4"></video>
           </div>
           <div class="work-body">
-            <p class="work-category">書法</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">書</span><p class="work-category">書法</p></div>
             <h3 class="work-title">春夜宴從弟桃花園序 · 書法動畫</h3>
             <p class="work-desc">唐·李白《春夜宴從弟桃花園序》。以手書原作爲紙面，逐字逐句展開——開瓊筵以坐花，飛羽觴而醉月。</p>
           </div>
@@ -96,7 +97,7 @@
             <img src="4c.jpg" alt="書法作品 01 - 臨帖手記" style="width:100%; height:100%; object-fit:cover;">
           </div>
           <div class="work-body">
-            <p class="work-category">書法</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">書</span><p class="work-category">書法</p></div>
             <h3 class="work-title">臨帖手記</h3>
             <p class="work-desc">從臨摹到嘗試創作，筆墨是讓自己慢下來的方式。</p>
           </div>
@@ -104,10 +105,10 @@
 
         <article class="work-card" data-category="calligraphy">
           <div class="work-image">
-            <img src="3.jpg" alt="書法作品 02 - 日常字課" style="windth:100%; height:100%; object-fit:cover;">
+            <img src="3.jpg" alt="書法作品 02 - 日常字課" style="width:100%; height:100%; object-fit:cover;">
           </div>
           <div class="work-body">
-            <p class="work-category">書法</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">書</span><p class="work-category">書法</p></div>
             <h3 class="work-title">日常字課</h3>
             <p class="work-desc">每日一帖，記錄練習中的得失與小小的進步。</p>
           </div>
@@ -117,7 +118,7 @@
         <article class="work-card" data-category="design">
           <div class="work-image"><img src="9.jpg" alt="設計作品 01 - 個人品牌視覺" style="width:100%; height:100%; object-fit:cover;"></div>
           <div class="work-body">
-            <p class="work-category">設計</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">設</span><p class="work-category">設計</p></div>
             <h3 class="work-title">個人品牌視覺</h3>
             <p class="work-desc">爲這個小小的站點做的視覺嘗試，希望簡潔而有溫度。</p>
           </div>
@@ -126,7 +127,7 @@
         <article class="work-card" data-category="design">
           <div class="work-image"><img src="10.jpg" alt="設計作品 02 - 海報與排版練習" style="width:100%; height:100%; object-fit:cover;"></div>
           <div class="work-body">
-            <p class="work-category">設計</p>
+            <div class="work-meta"><span class="seal" aria-hidden="true">設</span><p class="work-category">設計</p></div>
             <h3 class="work-title">海報與排版練習</h3>
             <p class="work-desc">一些關於文字排版與視覺層次的小練習。</p>
           </div>
@@ -137,7 +138,9 @@
 
   <footer>
     <div class="container">
+      <p class="footer-motto">一年好景君須記，最是橙黃橘綠時</p>
       <p>© 2026 貓小賢 · 用文字與影像記錄生活</p>
+      <p class="footer-links"><a href="works.html">作品</a> · <a href="animation.html">動畫</a> · <a href="shili.html">詩曆</a> · <a href="materials.html">資料</a> · <a href="contact.html">聯繫</a></p>
     </div>
   </footer>
 
